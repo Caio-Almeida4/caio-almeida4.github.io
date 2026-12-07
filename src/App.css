@@ -1,0 +1,129 @@
+.portfolio-layout {
+  display: flex;
+  min-height: 100svh;
+}
+
+.portfolio-main {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  max-width: 1180px;
+  flex-direction: column;
+  margin-inline: auto;
+  padding: 0 clamp(28px, 7vw, 104px);
+}
+
+.eyebrow {
+  margin: 0 0 22px;
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+}
+
+.page-intro h1 {
+  margin: 0;
+  font-family: var(--heading);
+  font-size: clamp(44px, 6vw, 68px);
+  font-weight: 500;
+  letter-spacing: -0.055em;
+  line-height: 1.05;
+}
+
+.primary-link,
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  color: var(--text-h);
+  font-size: 14px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.primary-link {
+  margin-top: 32px;
+  padding: 14px 18px;
+  border: 1px solid var(--accent);
+  border-radius: 4px;
+  background: var(--accent);
+  color: #fffaf5;
+  transition: background-color 160ms ease, transform 160ms ease;
+}
+
+.primary-link:hover {
+  transform: translateY(-2px);
+  background: var(--accent-hover);
+}
+
+.primary-link:focus-visible,
+.text-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.page-intro {
+  max-width: 720px;
+  padding-bottom: 38px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+}
+
+.page-intro .eyebrow {
+  margin-bottom: 18px;
+}
+
+.page-intro h1 {
+  font-size: clamp(44px, 6vw, 68px);
+}
+
+.page-intro-copy {
+  max-width: 520px;
+  margin-top: 18px;
+  color: var(--text);
+  line-height: 1.7;
+}
+
+.not-found-page {
+  padding-block: 90px;
+}
+
+.site-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: auto;
+  padding: 22px 0 28px;
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+@media (max-width: 720px) {
+  .portfolio-layout {
+    flex-direction: column;
+  }
+
+  .portfolio-main {
+    flex: initial;
+    width: auto;
+    max-width: none;
+    padding-inline: clamp(22px, 7vw, 40px);
+  }
+
+  .site-footer {
+    margin-top: 0;
+  }
+
+  .not-found-page {
+    padding-block: 64px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

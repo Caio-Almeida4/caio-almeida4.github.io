@@ -1,0 +1,23 @@
+.projects-page {
+  padding-block: 74px 96px;
+  text-align: left;
+}
+
+.projects-intro {
+  margin-bottom: 38px;
+}
+
+.projects-list {
+  display: grid;
+  gap: 24px;
+}
+
+@media (max-width: 720px) {
+  .projects-page {
+    padding-block: 52px 72px;
+  }
+
+  .projects-intro {
+    margin-bottom: 28px;
+  }
+}
