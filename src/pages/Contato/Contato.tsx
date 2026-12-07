@@ -44,7 +44,10 @@ export function Contato() {
           </ul>
         </div>
       </div>
-      <a className="text-link contact-project-link" href="/projetos">
+      <a
+        className="text-link contact-project-link"
+        href={`${import.meta.env.BASE_URL}#/projetos`}
+      >
         Enquanto isso, conheça meus projetos <span aria-hidden="true">↗</span>
       </a>
     </article>
